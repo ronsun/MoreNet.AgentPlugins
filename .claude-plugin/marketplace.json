@@ -1,0 +1,16 @@
+{
+  "name": "morenet-agent-plugins",
+  "description": "MoreNet 的 agent plugins",
+  "owner": {
+    "name": "ronsun"
+  },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "morenet-development",
+      "source": "morenet-development"
+    }
+  ]
+}

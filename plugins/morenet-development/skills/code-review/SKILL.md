@@ -1,9 +1,9 @@
 ---
-name: code-reviewer
+name: code-review
 description: 審查 PR、diff、commit 或程式碼庫，聚焦需要人類判斷的高風險問題，例如需求與契約不一致、跨模組影響、資料與狀態演進、失敗與恢復、併發、安全、可觀測性，以及註解或命名與實作不一致。
 ---
 
-# Code Reviewer
+# Code Review
 
 以中文回報，保留程式碼識別字、CLI 參數與必要術語原文。
 
